@@ -1,0 +1,126 @@
+.business {
+  display: grid;
+  grid-template-columns: 1.15fr 0.85fr;
+  gap: 24px;
+  align-items: stretch;
+
+  &__card {
+    background: var(--deep-2);
+    border: 1px solid var(--deep-3);
+    border-radius: var(--radius-lg);
+    padding: 30px;
+    display: flex;
+    flex-direction: column;
+
+    h3 {
+      font-size: 1.25rem;
+      margin-bottom: 8px;
+    }
+
+    .care-tag {
+      align-self: flex-start;
+      padding: 6px 12px 6px 10px;
+    }
+  }
+
+  &__desc {
+    color: var(--muted-dark);
+    font-size: 0.92rem;
+    margin-bottom: 22px;
+  }
+
+  &__clients {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+    margin-bottom: 22px;
+  }
+
+  &__client {
+    padding: 7px 16px;
+    border-radius: 999px;
+    border: 1px solid var(--deep-3);
+    font-size: 0.82rem;
+    font-weight: 500;
+    color: var(--on-deep);
+    background: rgba(24, 199, 178, 0.08);
+  }
+
+  &__features {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px 20px;
+    margin-top: auto;
+
+    li {
+      display: flex;
+      align-items: center;
+      gap: 9px;
+      font-size: 0.9rem;
+
+      svg {
+        color: var(--aqua);
+        flex-shrink: 0;
+      }
+    }
+  }
+
+  /* ---- franchise dashboard mock ---- */
+  &__dash {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    background: var(--deep);
+    border: 1px solid var(--deep-3);
+    border-radius: var(--radius);
+    padding: 18px;
+    margin-bottom: 18px;
+  }
+
+  &__dash-row {
+    display: flex;
+    align-items: flex-end;
+    justify-content: space-between;
+    gap: 14px;
+
+    > .mono {
+      font-size: 0.68rem;
+      letter-spacing: 0.08em;
+      color: var(--muted-dark);
+    }
+  }
+
+  &__spark {
+    display: flex;
+    align-items: flex-end;
+    gap: 3px;
+    height: 30px;
+
+    i {
+      width: 7px;
+      border-radius: 2px 2px 0 0;
+      background: var(--aqua);
+      opacity: 0.85;
+      min-height: 3px;
+    }
+  }
+
+  &__soon {
+    align-self: flex-start;
+    margin-top: auto;
+    padding: 6px 14px;
+    border-radius: 999px;
+    border: 1.5px dashed var(--aqua);
+    color: var(--aqua);
+    font-size: 0.72rem;
+    font-weight: 600;
+    letter-spacing: 0.12em;
+    text-transform: uppercase;
+  }
+}
+
+@media (max-width: 900px) {
+  .business {
+    grid-template-columns: 1fr;
+  }
+}
